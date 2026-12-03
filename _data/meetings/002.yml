@@ -1,0 +1,24 @@
+# One file per meeting. Copy this file to e.g. 002.yml and edit it to add a new meeting.
+# The file name only needs to be unique; meetings are ordered by "date".
+#
+# PLACEHOLDER CONTENT — replace with the real details of the first meeting.
+
+edition: 1
+date: 2027-02-03            # YYYY-MM-DD
+start: "18:00"              # 24h, local time (Europe/Berlin)
+end: "20:00"
+location:
+  name: Gateway Factory @ InnoDom Cologne
+  address: Weyertal 109, 50931 Lindenthal
+  map_url: "https://maps.app.goo.gl/vSu14KRBRgmJiiMt7" # optional, e.g. a Google Maps / OpenStreetMap link
+signup_url: https://luma.com/diql5rqa   # Luma event link
+title: ""                   # optional, e.g. "Learning from demonstration"; defaults to "Edition #N"
+description: ""             # optional short blurb shown under the title
+
+papers:                     # 1 to 3 papers
+  - title: "TBA"
+    url: ""
+    presenter_id: ""
+  - title: "TBA"
+    url: ""
+    presenter_id: ""
